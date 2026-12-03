@@ -16,11 +16,11 @@ How can a segmentation model trained on synthetic streets adapt to real ones whe
 
 **arXiv preprint** · **Junhao Yan**, Dachun Kai, Xiaoyan Sun
 
-From just 150 ms of camera events, we forecast depth, point clouds, and camera poses at a chosen future time. The preview shows the scene and predicted depth 200 ms ahead.
+From just 150 ms of camera events, we forecast depth, point clouds, and camera poses at a chosen future time. In this bridge sequence, each RGB frame appears beside the depth map forecast for that moment 200 ms earlier.
 
-[![A street scene beside the 200 ms depth forecast and the timeline of input events.](media/eventworld-preview.jpg)](https://yan391.github.io/EventWorld/)
+[![Driving demo showing the RGB sequence beside EventWorld’s 200 ms depth forecasts.](https://raw.githubusercontent.com/yan391/EventWorld/main/media/bridge-forecast.gif)](https://yan391.github.io/EventWorld/#driving)
 
-[Driving demos](https://yan391.github.io/EventWorld/) · [arXiv paper](https://arxiv.org/abs/2612.03691) · [Code](https://github.com/yan391/EventWorld)
+[Open interactive driving demo](https://yan391.github.io/EventWorld/#driving) · [arXiv paper](https://arxiv.org/abs/2612.03691) · [Code](https://github.com/yan391/EventWorld)
 
 ## Education
 
