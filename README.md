@@ -1,16 +1,19 @@
-# Junhao Yan
-
-I'm a computer science undergraduate at Wuhan University of Technology. I'm interested in world models and 3D reconstruction, especially how observations of a moving scene can reveal its geometry and help us predict what happens next.
-
-## Education
-
-- **Wuhan University of Technology** · B.S. in Computer Science and Technology, 2023–2027 (expected)
-- **University of Science and Technology of China** · Incoming master's student, 2027–2030 (expected)
+I’m Junhao. I’m interested in how machines reconstruct a moving scene and predict how its geometry will change.
 
 ## EventWorld
 
-Can an event camera tell us what a scene will look like a moment from now? In EventWorld, we use 150 ms of camera events to forecast depth, point clouds, and camera poses at a chosen future time.
+[![A street scene and its predicted depth 200 ms into the future, with a timeline of the camera events used for prediction.](media/eventworld-preview.jpg)](https://yan391.github.io/EventWorld/)
 
-[Project & demos](https://yan391.github.io/EventWorld/) · [Paper](https://arxiv.org/abs/2612.03691) · [Code](https://github.com/yan391/EventWorld)
+We use **150 ms of camera events** to forecast depth, point clouds, and camera poses. In the example above, the camera frame shows the street 200 ms later so you can compare it with the model’s depth forecast.
 
-Contact me at [yanjunhao@whut.edu.cn](mailto:yanjunhao@whut.edu.cn).
+**[Explore the driving demos](https://yan391.github.io/EventWorld/)**　·　[Read the paper](https://arxiv.org/abs/2612.03691)　·　[View code](https://github.com/yan391/EventWorld)
+
+## Education
+
+**2023–2027** · Wuhan University of Technology  
+B.S. in Computer Science and Technology, expected 2027
+
+**2027–2030** · University of Science and Technology of China  
+Incoming master’s student, starting in 2027
+
+[yanjunhao@whut.edu.cn](mailto:yanjunhao@whut.edu.cn)
